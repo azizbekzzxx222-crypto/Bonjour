@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SWEET HOUSE — Hayotingizga shirinlik ulashing!</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-info">
+        <span>📍 Toshkent sh., Amir Temur shoh ko'chasi 88-uy</span>
+        <span class="sep">•</span>
+        <span>🕒 Har kuni: 08:30 – 22:30</span>
+      </div>
+      <div class="top-links">
+        <a href="tel:+998907775544">📞 +998 (90) 777-55-44</a>
+        <a href="https://t.me/sweethouse_uz" target="_blank" rel="noopener" class="tg-pill">✈️ Telegram orqali bog'lanish</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-main">
+      <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Menyu">☰</button>
+
+      <a href="#home" class="brand-logo" data-nav="home">
+        <div class="brand-emblem">🍰</div>
+        <div class="brand-texts">
+          <span class="brand-name">SWEET <span>HOUSE</span></span>
+          <span class="brand-tagline">ARTISAN PATISSERIE &amp; DESSERTS</span>
+        </div>
+      </a>
+
+      <div class="header-search">
+        <input type="text" id="globalSearchInput" placeholder="Shirinlik nomi yoki tarkibini qidiring (masalan: Medovik, Trufel, Kruassan)..." autocomplete="off" />
+        <button id="globalSearchBtn" type="button">Qidirish</button>
+      </div>
+
+      <div class="header-tools">
+        <button class="tool-btn" data-nav="compare" title="Shirinliklarni solishtirish">
+          <span class="tool-icon">⚖️</span>
+          <span class="tool-text">Solishtirish</span>
+          <span class="tool-badge" id="compareCount">0</span>
+        </button>
+
+        <button class="tool-btn" data-nav="favorites" title="Sevimlilar">
+          <span class="tool-icon">💖</span>
+          <span class="tool-text">Sevimlilar</span>
+          <span class="tool-badge" id="favCount">0</span>
+        </button>
+
+        <button class="tool-btn cart-tool-btn" data-nav="cart" title="Savatcha">
+          <span class="tool-icon">🛍️</span>
+          <div class="cart-mini">
+            <span class="tool-text">Savatcha</span>
+            <span class="cart-sum-label" id="headerCartTotal">0 so'm</span>
+          </div>
+          <span class="tool-badge badge-gold" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="site-nav" id="mainNav">
+      <div class="container">
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active" data-nav="home">Bosh sahifa</a></li>
+          <li><a href="#all" class="nav-link" data-nav="all">Barcha shirinliklar</a></li>
+          <li><a href="#tortlar" class="nav-link" data-nav="tortlar">🎂 Tortlar</a></li>
+          <li><a href="#pirojniylar" class="nav-link" data-nav="pirojniylar">🧁 Pirojniylar</a></li>
+          <li><a href="#donutlar" class="nav-link" data-nav="donutlar">🍩 Donutlar</a></li>
+          <li><a href="#pechenyelar" class="nav-link" data-nav="pechenyelar">🍪 Pechenyelar</a></li>
+          <li><a href="#shokoladlar" class="nav-link" data-nav="shokoladlar">🍫 Shokoladlar</a></li>
+          <li><a href="#pishiriqlar" class="nav-link" data-nav="pishiriqlar">🥐 Pishiriqlar</a></li>
+          <li><a href="#maxsus" class="nav-link" data-nav="maxsus">🍓 Maxsus shirinliklar</a></li>
+          <li><a href="#discounts" class="nav-link nav-sale" data-nav="discounts">✨ Chegirmalar</a></li>
+          <li><a href="#about" class="nav-link" data-nav="about">Biz haqimizda</a></li>
+          <li><a href="#contact" class="nav-link" data-nav="contact">Aloqa</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="mainApp">
+    <section id="view-home" class="page-view active">
+      <div class="hero-banner">
+        <div class="container hero-layout">
+          <div class="hero-left">
+            <div class="hero-pill">✨ TABIIY MASALLIQLAR • QO‘L MEHNATI • PREMIUM SIFAT</div>
+            <h1>🍓 SWEET HOUSE — HAYOTINGIZGA SHIRINLIK ULASHING!</h1>
+            <p>Har kuni tongda yangi pishirilgan mualliflik tortlari, nozik fransuz pirojniylari, Belgiya shokoladi va bayramona sovg‘a to‘plamlari — uyingizgacha ehtiyotkorlik bilan yetkazib beriladi.</p>
+            <div class="hero-cta">
+              <button class="btn btn-primary btn-lg" data-nav="all">Shirinliklarni ko‘rish (72+ tur)</button>
+              <button class="btn btn-gold btn-lg" data-nav="checkout">🎂 Maxsus tort buyurtma qilish</button>
+            </div>
+            <div class="hero-metrics">
+              <div><strong>72+</strong><span>Noyob shirinliklar</span></div>
+              <div><strong>100%</strong><span>Tabiiy qaymoq va sariyog'</span></div>
+              <div><strong>60 daq</strong><span>Toshkent bo'ylab yetkazish</span></div>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="hero-showcase">
+              <div class="showcase-badge">👑 KUNNING ENG SARA DESERTLARI</div>
+              <div class="hero-collage" id="heroCollageGrid"></div>
+              <div class="showcase-bottom">
+                <div>
+                  <small>Maxsus tortlar buyurtmasi</small>
+                  <strong>Individual dizayn va yozuv bilan</strong>
+                </div>
+                <button class="btn btn-primary btn-sm" data-nav="tortlar">Tortlar →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-pad">
+        <div class="container">
+          <div class="sec-head">
+            <div>
+              <h2>Shirinliklar kategoriyalari</h2>
+              <p>Har bir kayfiyat va bayram uchun alohida tayyorlangan lazzatlar</p>
+            </div>
+            <button class="btn btn-outline-choco" data-nav="all">Barchasini ko‘rish →</button>
+          </div>
+          <div class="cat-grid" id="homeCategoriesGrid"></div>
+        </div>
+      </div>
+
+      <div class="section-pad bg-cream-alt">
+        <div class="container">
+          <div class="special-banners-grid">
+            <div class="promo-card promo-pink" onclick="filterSpecialTag('birthday')">
+              <span class="promo-tag">🎂 TUG‘ILGAN KUN UCHUN</span>
+              <h3>Tug‘ilgan kun tortlari</h3>
+              <p>Shokoladli, qulupnayli va individual yozuvli bayram tortlari</p>
+              <span class="promo-link">Tanlash →</span>
+            </div>
+            <div class="promo-card promo-gold" onclick="filterSpecialTag('gift')">
+              <span class="promo-tag">🎁 SOVG‘A TO‘PLAMLARI</span>
+              <h3>Premium sovg‘a bokslari</h3>
+              <p>Makaronlar, trufellar va shokoladli qulupnay to‘plamlari</p>
+              <span class="promo-link">Ko‘rish →</span>
+            </div>
+            <div class="promo-card promo-choco" onclick="filterSpecialTag('newyear')">
+              <span class="promo-tag">🎄 YANGI YIL SHIRINLIKLARI</span>
+              <h3>Yangi yil kolleksiyasi</h3>
+              <p>Zanjabilli pechenyelar, bayramona tortlar va shokolad figuralari</p>
+              <span class="promo-link">Katalogga o‘tish →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-pad">
+        <div class="container">
+          <div class="sec-head">
+            <div>
+              <h2>✨ Shirin chegirmalar</h2>
+              <p>Sevimli desertlaringizni maxsus bayramona narxlarda xarid qiling</p>
+            </div>
+            <button class="btn btn-primary" data-nav="discounts">Barcha chegirmalar →</button>
+          </div>
+          <div class="products-grid" id="homeDiscountGrid"></div>
+        </div>
+      </div>
+
+      <div class="section-pad bg-cream-alt">
+        <div class="container">
+          <div class="sec-head">
+            <div>
+              <h2>🍓 Yangi va eng ko‘p sotilganlar</h2>
+              <p>Qandolatchilarimizning eng so‘nggi retseptlari va mijozlar tanlovi</p>
+            </div>
+            <button class="btn btn-choco" data-nav="all">To‘liq katalog →</button>
+          </div>
+          <div class="products-grid" id="homeNewGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-catalog" class="page-view">
+      <div class="container catalog-wrap">
+        <aside class="filter-sidebar" id="catalogSidebar">
+          <div class="filter-head">
+            <h3>🔍 Saralash va Filtr</h3>
+            <button class="btn-link-danger" id="resetFiltersBtn">Tozalash</button>
+          </div>
+
+          <div class="filter-box">
+            <h4>Kategoriya</h4>
+            <div class="filter-options" id="sidebarCategoryList"></div>
+          </div>
+
+          <div class="filter-box">
+            <h4>Narx oralig‘i (so‘m)</h4>
+            <div class="price-range-row">
+              <input type="number" id="minPriceInput" placeholder="Dan: 0" />
+              <input type="number" id="maxPriceInput" placeholder="Gacha: 500 000" />
+            </div>
+            <button class="btn btn-choco btn-sm btn-block" id="applyPriceBtn" style="margin-top:8px;">Narxni qo‘llash</button>
+          </div>
+
+          <div class="filter-box">
+            <h4>Maxsus tanlov</h4>
+            <label class="check-row"><input type="checkbox" id="chkDiscount" /> Chegirmadagi mahsulotlar</label>
+            <label class="check-row"><input type="checkbox" id="chkBestseller" /> Eng ko‘p sotilganlar</label>
+            <label class="check-row"><input type="checkbox" id="chkNew" /> Yangi mahsulotlar</label>
+            <label class="check-row"><input type="checkbox" id="chkBirthday" /> Tug‘ilgan kun uchun</label>
+            <label class="check-row"><input type="checkbox" id="chkGift" /> Sovg‘a to‘plamlari</label>
+            <label class="check-row"><input type="checkbox" id="chkNewYear" /> Yangi yil shirinliklari</label>
+          </div>
+        </aside>
+
+        <div class="catalog-content">
+          <div class="catalog-header-bar">
+            <div>
+              <h1 id="catalogHeading">Barcha shirinliklar</h1>
+              <p>Topilgan shirinliklar: <strong id="catalogCount">0</strong> ta</p>
+            </div>
+            <div class="catalog-actions">
+              <button class="btn btn-choco mobile-filter-btn" id="mobileFilterToggle">⚙️ Filtrlar</button>
+              <select id="sortSelect" class="sort-dropdown" aria-label="Saralash">
+                <option value="default">Saralash: Odatiy</option>
+                <option value="price-asc">Eng arzon shirinliklar</option>
+                <option value="price-desc">Eng qimmat shirinliklar</option>
+                <option value="discount">Chegirma foizi bo‘yicha</option>
+                <option value="bestseller">Eng ko‘p sotilganlar</option>
+                <option value="newest">Yangi mahsulotlar</option>
+                <option value="rating">Yuqori reyting bo‘yicha</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="products-grid" id="catalogProductsGrid"></div>
+          <div id="emptyCatalogBox" class="empty-card hidden">
+            <div class="empty-emoji">🧁</div>
+            <h3>Mos shirinlik topilmadi</h3>
+            <p>Qidiruv so‘zini o‘zgartiring yoki filtrlarni bekor qiling.</p>
+            <button class="btn btn-primary" id="clearAllFiltersBtn">Barcha shirinliklarni ko‘rsatish</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-detail" class="page-view">
+      <div class="container">
+        <div class="crumbs">
+          <a href="#home" data-nav="home">Bosh sahifa</a> /
+          <a href="#all" data-nav="all">Katalog</a> /
+          <span id="detailCrumbTitle">Shirinlik</span>
+        </div>
+        <div id="productDetailCard" class="detail-container"></div>
+      </div>
+    </section>
+
+    <section id="view-favorites" class="page-view">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h1>💖 Sevimli shirinliklarim</h1>
+            <p>Siz yoqtirgan desertlar ro‘yxati (brauzeringizda avtomatik saqlanadi)</p>
+          </div>
+          <button class="btn btn-outline-choco" id="clearFavoritesBtn">Ro‘yxatni tozalash</button>
+        </div>
+        <div class="products-grid" id="favoritesGrid"></div>
+        <div id="emptyFavoritesBox" class="empty-card hidden">
+          <div class="empty-emoji">🤍</div>
+          <h3>Sevimlilar ro‘yxati bo‘sh</h3>
+          <p>Shirinlik kartochkasidagi yurakcha tugmasini bosib sevimli desertlaringizni saqlang.</p>
+          <button class="btn btn-primary" data-nav="all">Shirinliklarni tanlash</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-compare" class="page-view">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h1>⚖️ Shirinliklarni solishtirish</h1>
+            <p>Tarkibi, og‘irligi va narxini yonma-yon taqqoslang (4 tagacha)</p>
+          </div>
+          <button class="btn btn-outline-choco" id="clearCompareBtn">Tozalash</button>
+        </div>
+        <div id="compareTableWrap" class="compare-wrap"></div>
+        <div id="emptyCompareBox" class="empty-card hidden">
+          <div class="empty-emoji">⚖️</div>
+          <h3>Solishtirish ro‘yxati bo‘sh</h3>
+          <p>Kartochkalardagi "⚖️" tugmasini bosib shirinliklarni taqqoslash uchun qo‘shing.</p>
+          <button class="btn btn-primary" data-nav="all">Katalogga o‘tish</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-cart" class="page-view">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h1>🛍️ Savatcha</h1>
+            <p>Tanlangan shirinliklar va yetkazib berish hisob-kitobi</p>
+          </div>
+          <button class="btn btn-outline-choco" id="clearCartBtn">Savatchani tozalash</button>
+        </div>
+        <div id="cartLayout" class="cart-grid">
+          <div id="cartItemsContainer" class="cart-list"></div>
+          <div id="cartSummaryContainer" class="summary-box"></div>
+        </div>
+        <div id="emptyCartBox" class="empty-card hidden">
+          <div class="empty-emoji">🛍️</div>
+          <h3>Savatchangiz hozircha bo‘sh</h3>
+          <p>O‘zingiz va yaqinlaringiz uchun eng mazali shirinliklarni tanlang.</p>
+          <button class="btn btn-primary" data-nav="all">Xaridni boshlash</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-checkout" class="page-view">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h1>🎀 Buyurtma berish</h1>
+            <p>Oddiy buyurtma yoki individual dizayndagi maxsus tort rasmiylashtiring</p>
+          </div>
+          <button class="btn btn-outline-choco" data-nav="cart">← Savatchaga qaytish</button>
+        </div>
+
+        <div class="checkout-grid">
+          <form id="checkoutForm" class="checkout-card">
+            <h3>1. Yetkazib berish ma’lumotlari</h3>
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="custName">Ism va familiya *</label>
+                <input type="text" id="custName" required placeholder="Masalan: Nilufar Karimova" />
+              </div>
+              <div class="field-group">
+                <label for="custPhone">Telefon raqami *</label>
+                <input type="tel" id="custPhone" required placeholder="+998 90 123 45 67" />
+              </div>
+              <div class="field-group">
+                <label for="deliveryDate">Yetkazib berish sanasi *</label>
+                <input type="date" id="deliveryDate" required />
+              </div>
+              <div class="field-group">
+                <label for="deliveryTime">Yetkazib berish vaqti *</label>
+                <select id="deliveryTime" required>
+                  <option value="09:00 – 12:00">09:00 – 12:00 (Ertalab)</option>
+                  <option value="12:00 – 15:00">12:00 – 15:00 (Tushlik)</option>
+                  <option value="15:00 – 18:00">15:00 – 18:00 (Kunduzi)</option>
+                  <option value="18:00 – 21:30">18:00 – 21:30 (Kechqurun)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="custAddress">Yetkazib berish manzili *</label>
+              <textarea id="custAddress" rows="2" required placeholder="Tuman, ko'cha, uy, xonadon va mo'ljal..."></textarea>
+            </div>
+
+            <div class="custom-cake-box">
+              <label class="custom-cake-toggle">
+                <input type="checkbox" id="includeCustomCake" />
+                <span>🎂 <strong>Maxsus individual tort buyurtma qilish</strong> (ixtiyoriy)</span>
+              </label>
+
+              <div id="customCakeFields" class="custom-cake-fields hidden">
+                <div class="form-row-2">
+                  <div class="field-group">
+                    <label for="cakeSize">Tort o‘lchami va og‘irligi</label>
+                    <select id="cakeSize">
+                      <option value="1.5 kg (8–10 kishilik)|260000">1.5 kg (8–10 kishilik) — 260 000 so'm</option>
+                      <option value="2.5 kg (14–16 kishilik)|410000">2.5 kg (14–16 kishilik) — 410 000 so'm</option>
+                      <option value="4.0 kg (22–25 kishilik, 2 qavatli)|650000">4.0 kg (22–25 kishilik, 2 qavatli) — 650 000 so'm</option>
+                    </select>
+                  </div>
+                  <div class="field-group">
+                    <label for="cakeFlavor">Tort ta’mi (nachinka)</label>
+                    <select id="cakeFlavor">
+                      <option value="Shokoladli-gilosli (Black Forest)">Shokoladli-gilosli (Black Forest)</option>
+                      <option value="Qulupnayli krem-chiz (Strawberry Velvet)">Qulupnayli krem-chiz (Strawberry Velvet)</option>
+                      <option value="Asalli Medovik qaymoqli krem bilan">Asalli Medovik qaymoqli krem bilan</option>
+                      <option value="Pistali va malinali mualliflik">Pistali va malinali mualliflik</option>
+                      <option value="Karamelli Snickers va yeryong'oq">Karamelli Snickers va yeryong'oq</option>
+                    </select>
+                  </div>
+                  <div class="field-group">
+                    <label for="cakeDesign">Tort dizayni</label>
+                    <select id="cakeDesign">
+                      <option value="Yangi rezavor mevalar va oltin barglar bilan">Yangi rezavor mevalar va oltin barglar bilan</option>
+                      <option value="Minimalist krem-chiz va shokolad oqimlari">Minimalist krem-chiz va shokolad oqimlari</option>
+                      <option value="Tug'ilgan kun uchun shampan va shokolad sharlar">Tug'ilgan kun uchun shokolad sharlar</option>
+                      <option value="Bolalar bayrami uchun rangli bezak">Bolalar bayrami uchun rangli bezak</option>
+                    </select>
+                  </div>
+                  <div class="field-group">
+                    <label for="cakeDate">Tort tayyor bo‘lish sanasi</label>
+                    <input type="date" id="cakeDate" />
+                  </div>
+                </div>
+                <div class="field-group">
+                  <label for="cakeInscription">Tort ustiga yoziladigan tabrik matni</label>
+                  <input type="text" id="cakeInscription" placeholder="Masalan: Tug'ilgan kuning muborak, Azizam!" />
+                </div>
+              </div>
+            </div>
+
+            <div class="backend-alert">
+              <strong>ℹ️ Buyurtma tizimi haqida eslatma:</strong>
+              <p>Hozirda saytga server (Backend) yoki Telegram Bot API ulanmagan. Buyurtmani tasdiqlaganingizda ma'lumotlar lokal saqlanadi hamda Telegram menejeriga yuborish uchun tayyor buyurtma cheki ochiladi.</p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Buyurtmani tasdiqlash</button>
+          </form>
+
+          <div class="summary-box" id="checkoutSummaryCard"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-about" class="page-view">
+      <div class="container">
+        <div class="about-banner">
+          <span class="hero-pill">SWEET HOUSE TARIXI</span>
+          <h1>Muhabbat va san’at bilan yaratilgan qandolatchilik uyi</h1>
+          <p><strong>SWEET HOUSE</strong> — bu har bir desert kichik san’at asari sifatida tayyorlanadigan zamonaviy qandolat do‘koni. Biz sun’iy qo‘shimchalarsiz, faqat tabiiy 82.5% sariyog‘, yangi qaymoq, Belgiya shokoladi va sarxil mevalardan foydalanamiz.</p>
+        </div>
+        <div class="about-features">
+          <div class="feature-card">
+            <div class="f-icon">🍓</div>
+            <h3>100% Tabiiy masalliqlar</h3>
+            <p>Margarin va sun'iy aromatizatorlarsiz, faqat sof sut mahsulotlari va tabiiy vanil.</p>
+          </div>
+          <div class="feature-card">
+            <div class="f-icon">👩‍🍳</div>
+            <h3>Tajribali shef-qandolatchilar</h3>
+            <p>Fransuz va Yevropa maktabi an'analari asosida har kuni yangi pishiriqlar.</p>
+          </div>
+          <div class="feature-card">
+            <div class="f-icon">🎂</div>
+            <h3>Individual tort dizayni</h3>
+            <p>To'y, tug'ilgan kun va korporativ tadbirlar uchun maxsus retsept va bezaklar.</p>
+          </div>
+          <div class="feature-card">
+            <div class="f-icon">🚗</div>
+            <h3>Sovutgichli tezkor yetkazish</h3>
+            <p>Tort va pirojniylar shaklini buzmasdan maxsus qadoqlarda yetkaziladi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-contact" class="page-view">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h1>📞 Biz bilan bog‘lanish</h1>
+            <p>Tort buyurtmasi yoki hamkorlik bo‘yicha savollaringizga mamnuniyat bilan javob beramiz</p>
+          </div>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-card">
+            <h3>Qandolat uyimiz manzili</h3>
+            <ul class="contact-items">
+              <li><strong>📍 Manzil:</strong> Toshkent shahri, Yunusobod tumani, Amir Temur shoh ko'chasi, 88-uy</li>
+              <li><strong>📞 Telefon:</strong> <a href="tel:+998907775544">+998 (90) 777-55-44</a></li>
+              <li><strong>✈️ Telegram:</strong> <a href="https://t.me/sweethouse_uz" target="_blank" rel="noopener">@sweethouse_uz</a></li>
+              <li><strong>📧 Email:</strong> hello@sweethouse.uz</li>
+              <li><strong>🕒 Ish vaqti:</strong> Har kuni 08:30 dan 22:30 gacha</li>
+            </ul>
+            <div style="display:flex; gap:10px; margin-top:16px; flex-wrap:wrap;">
+              <a href="tel:+998907775544" class="btn btn-primary">📞 Qo‘ng‘iroq qilish</a>
+              <a href="https://t.me/sweethouse_uz" target="_blank" rel="noopener" class="btn btn-choco">✈️ Telegramda yozish</a>
+            </div>
+          </div>
+
+          <form id="contactForm" class="contact-card">
+            <h3>Xabar qoldirish</h3>
+            <div class="field-group">
+              <label for="cName">Ismingiz *</label>
+              <input type="text" id="cName" required placeholder="Ismingizni kiriting" />
+            </div>
+            <div class="field-group">
+              <label for="cPhone">Telefon raqamingiz *</label>
+              <input type="tel" id="cPhone" required placeholder="+998 90 000 00 00" />
+            </div>
+            <div class="field-group">
+              <label for="cMsg">Xabaringiz *</label>
+              <textarea id="cMsg" rows="4" required placeholder="Qaysi tort yoki shirinlik haqida ma'lumot olmoqchisiz?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Telegram orqali yuborish</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="floating-bar">
+    <a href="https://t.me/sweethouse_uz" target="_blank" rel="noopener" class="float-circle float-tg" title="Telegram orqali bog'lanish">✈️</a>
+    <a href="tel:+998907775544" class="float-circle float-call" title="Telefon orqali bog'lanish">📞</a>
+  </div>
+
+  <div class="modal-backdrop hidden" id="orderModal">
+    <div class="modal-dialog">
+      <div class="modal-top">
+        <span>⚠️ DEMO REJIM (BACKEND / BOT ULANMAGAN)</span>
+        <button id="closeOrderModal" class="modal-x">✕</button>
+      </div>
+      <div class="modal-content" id="orderModalBody"></div>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-stack"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-cols">
+      <div>
+        <div class="brand-logo">
+          <div class="brand-emblem">🍰</div>
+          <div class="brand-texts">
+            <span class="brand-name" style="color:#fff;">SWEET <span>HOUSE</span></span>
+            <span class="brand-tagline" style="color:#f5ebe0;">HAYOTINGIZGA SHIRINLIK ULASHING</span>
+          </div>
+        </div>
+        <p class="footer-about">Har kuni yangi pishirilgan tortlar, fransuz pirojniylari, Belgiya shokoladi va maxsus sovg'a to'plamlari.</p>
+      </div>
+
+      <div>
+        <h4>Shirinliklar</h4>
+        <ul>
+          <li><a href="#tortlar" data-nav="tortlar">Tortlar</a></li>
+          <li><a href="#pirojniylar" data-nav="pirojniylar">Pirojniylar</a></li>
+          <li><a href="#donutlar" data-nav="donutlar">Donutlar</a></li>
+          <li><a href="#pechenyelar" data-nav="pechenyelar">Pechenyelar</a></li>
+          <li><a href="#shokoladlar" data-nav="shokoladlar">Shokoladlar</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Foydali bo‘limlar</h4>
+        <ul>
+          <li><a href="#pishiriqlar" data-nav="pishiriqlar">Pishiriqlar</a></li>
+          <li><a href="#maxsus" data-nav="maxsus">Maxsus shirinliklar</a></li>
+          <li><a href="#discounts" data-nav="discounts">Chegirmalar</a></li>
+          <li><a href="#about" data-nav="about">Biz haqimizda</a></li>
+          <li><a href="#contact" data-nav="contact">Aloqa</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Aloqa</h4>
+        <p>📍 Toshkent sh., Amir Temur 88</p>
+        <p>📞 <a href="tel:+998907775544">+998 (90) 777-55-44</a></p>
+        <p>✈️ <a href="https://t.me/sweethouse_uz" target="_blank" rel="noopener">@sweethouse_uz</a></p>
+        <p>🕒 Har kuni: 08:30 – 22:30</p>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <div class="container">© 2026 SWEET HOUSE Patisserie. Barcha huquqlar himoyalangan.</div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
